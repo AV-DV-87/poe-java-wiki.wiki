@@ -7,7 +7,7 @@
 * APPENDER : permet de configurer où sortent les messages produits par les loggers
 
 ## Message de log : 
-* un message String avec wildcard
+* un message String avec wildcard (exple sur logBack {})
 * un niveau de sévérité hierarchique qui donne l'importance du message (destinataire selon importance)
 * en option : un objet throwable
 
