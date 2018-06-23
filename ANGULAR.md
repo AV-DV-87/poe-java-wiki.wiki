@@ -16,4 +16,5 @@ Ce langage est ensuite transcompilé en Javascript ce qui lui permet d'être int
 
 # RESSOURCES
 [Documentation Angular](https://angular.io/docs)
+
 [Documentation Typescript](https://www.typescriptlang.org/docs/home.html)
