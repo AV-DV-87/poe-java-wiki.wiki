@@ -15,9 +15,28 @@ Deux API fondamentales pour la communication entre couches :
 * Java Messaging Service
 
 # IoC
-Inversion of Control : principe introduit par Spring 
+Inversion of Control : principe introduit par Spring.
+
+Plus d'implémentation à la main, c'est le framework qui impose les implémentations à effectuer.
+
+Sans Framework = Implementation | Framework = Injection
+------------ | -------------
+1.Servlet | Dao -> DaoImpl (scope protoype)
+IService service |
+service = new ServiceImpl() |
+2.Service | Service -> serviceImpl (Singleton)
+IDao = dao |
+dao = new DaoImpl |
+3.DAO | Presentation : injection de service
+Dao Impl |
 
 # Injection de dépendances
+
+Context : regroupe toutes les instances permettant de faire fonctionner l'application
+* plusieurs instances DaoImpl
+* une instance ServiceImpl
+* ServletImpl
+Toutes ces instances sont appelées des **Beans** et sont contenues dans un **Container de Beans**.
 
 
 # SOURCES
