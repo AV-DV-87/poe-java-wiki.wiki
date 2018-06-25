@@ -58,6 +58,14 @@ Application context = container beans de Spring
 	</listener>
 ```
 
+# INJECTION
+
+* Exemple d'injection direct du beans : 
+```JAVA
+        @Autowired
+	private ArticleService service;
+```
+
 
 # RESSOURCES
 
