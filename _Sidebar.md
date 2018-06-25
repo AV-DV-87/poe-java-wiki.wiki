@@ -7,6 +7,7 @@
     * [GIT / GITHUB](https://github.com/AV-DV-87/poe-java-wiki/wiki/GIT---GITHUB)
     * [MAVEN](https://github.com/AV-DV-87/poe-java-wiki/wiki/Maven)
     * [LIB LOGS](https://github.com/AV-DV-87/poe-java-wiki/wiki/Librairie-de-Log)
-
-
-
+* [A Faire]
+    - [ ] Java Bases
+    - [ ] Java Avancé
+    - [ ] MySQL et JDBC
