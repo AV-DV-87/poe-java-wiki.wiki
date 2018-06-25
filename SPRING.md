@@ -11,10 +11,12 @@ Il comprend tous les autres :
 Application context = container beans de Spring
 
 # Installation : 
-* récupération des dépendances sur mvn repository.
+* **Ajout des dépendances** sur mvn repository.
     * Spring context (beans, aop, core, expression)
     * Spring Web
-* configuration d'une Servlet dans java/resources/spring-dispatcher-servlet.xml [metadata config](https://docs.spring.io/spring/docs/5.0.7.RELEASE/spring-framework-reference/core.html#beans-factory-metadata)
+* Creer un fichier XML de **context Spring** : 
+
+configuration d'une Servlet dans java/resources/spring-dispatcher-servlet.xml [metadata config](https://docs.spring.io/spring/docs/5.0.7.RELEASE/spring-framework-reference/core.html#beans-factory-metadata)
 
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
@@ -42,7 +44,9 @@ Application context = container beans de Spring
 
 </beans>
 ```
-* Ajout d'un listener et des paramètres de context dans web.xml : 
+* Modification du démarrage de l'application web : 
+
+Ajout d'un listener et des paramètres de context dans web.xml : 
 ```XML
 <context-param>
 		<description>
