@@ -36,7 +36,13 @@ Context : regroupe toutes les instances permettant de faire fonctionner l'applic
 * plusieurs instances DaoImpl
 * une instance ServiceImpl
 * ServletImpl
-Toutes ces instances sont appelées des **Beans** et sont contenues dans un **Container de Beans**.
+* + config
+
+Toutes ces instances sont appelées des **Beans** et sont contenues dans un **Container de Beans**. Ces containers sont dit léger (lightweight container). Spring choisit quand ces beans sont créés ou détruits (cycle de vie des beans).
+
+Ceci est possible grâce à **l'API CDI** de JEE.
+
+__EJB__ est à l'inverse un container lourd.
 
 
 # SOURCES
