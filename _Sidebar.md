@@ -1,5 +1,6 @@
 * [COURS](#)
     * [JAVASCRIPT](https://github.com/AV-DV-87/poe-java-wiki/wiki/JAVASCRIPT)
+    * [ANGULAR](https://github.com/AV-DV-87/poe-java-wiki/wiki/ANGULAR)
 * [Outils](https://github.com/AV-DV-87/poe-java-wiki/wiki/Maven)
     * [UML](https://github.com/AV-DV-87/poe-java-wiki/wiki/UML)
     * [GIT / GITHUB](#)
