@@ -1,4 +1,23 @@
 # Synchroniser un fork : 
 https://help.github.com/articles/syncing-a-fork/
 
-#
+# Se connecter à GIT 
+git remote add origin https//github.com/USER/xxxx.git
+git remote -v (vérifier la connexion au git)
+
+# Charger fichier(s) à envoyer
+git add nomfichier
+git status (voir ce qui est "add")
+git commit -m "xxxxxx" (commit le/les fichiers avec le message "xxxxxx")
+
+# Récupérer git de quelqu'un
+git clone https://github.com/USER/XXX.git
+
+# Envoyer
+git push origin master
+
+# Si conflit, une solution : 
+git stach (mise de coté de vos modifs)
+git pull (rapatriement des modification du server)
+git stach pop ( fusion de la version pullé et de la votre)
+Ensuite sur Eclipse, il reste plus qu'à faire le tri/supprimer les doublons éventuels.
