@@ -1,11 +1,11 @@
 # Synchroniser un fork : 
 https://help.github.com/articles/syncing-a-fork/
-*     git remote add upstream https://github.com/AV-DV-87/modele-en-couche-v2
-*     git fetch upstream
-*     git add .
-*     git commit -m ""
-*     git fetch upstream
-*     git merge upstream/master
+### *     git remote add upstream https://github.com/AV-DV-87/modele-en-couche-v2
+### *     git fetch upstream
+### *     git add .
+### *     git commit -m ""
+### *     git fetch upstream
+### *     git merge upstream/master
 
 # Se connecter à GIT 
 git remote add origin https//github.com/USER/xxxx.git
@@ -23,7 +23,7 @@ git clone https://github.com/USER/XXX.git
 git push origin master
 
 # Si conflit, une solution : 
-git stach (mise de coté de vos modifs)
-git pull (rapatriement des modification du server)
-git stach pop ( fusion de la version pullé et de la votre)
-Ensuite sur Eclipse, il reste plus qu'à faire le tri/supprimer les doublons éventuels.
+* ### git stach (mise de coté de vos modifs)
+* ### git pull (rapatriement des modification du server)
+* ### git stach pop ( fusion de la version pullé et de la votre)
+* ### Ensuite sur Eclipse, il reste plus qu'à faire le tri/supprimer les doublons éventuels.
