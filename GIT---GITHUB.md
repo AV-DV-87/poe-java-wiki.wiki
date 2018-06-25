@@ -1,11 +1,11 @@
 # Synchroniser un fork : 
 https://help.github.com/articles/syncing-a-fork/
-    1. git remote add upstream https://github.com/AV-DV-87/modele-en-couche-v2
-    1. git fetch upstream
-    1. git add .
-    1. git commit -m ""
-    1. git fetch upstream
-    1. git merge upstream/master
+    - [x] git remote add upstream https://github.com/AV-DV-87/modele-en-couche-v2
+    - [x] git fetch upstream
+    - [x] git add .
+    - [x] git commit -m ""
+    - [x] git fetch upstream
+    - [x] git merge upstream/master
 
 # Se connecter à GIT 
 git remote add origin https//github.com/USER/xxxx.git
