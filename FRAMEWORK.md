@@ -14,6 +14,8 @@ Deux API fondamentales pour la communication entre couches :
 * RMI : Remote Method Invocation
 * Java Messaging Service
 
+![](https://docs.google.com/drawings/d/1ZNi7oFCCAKN_xMFVkGddbX5y9amKtC90t21VoKJ4GRw/edit?usp=sharing)
+
 # IoC
 Inversion of Control : principe introduit par Spring.
 
