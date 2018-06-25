@@ -40,6 +40,23 @@ Application context = container beans de Spring
 
 </beans>
 ```
+* Ajout d'un listener et des paramètres de context dans web.xml : 
+```XML
+<context-param>
+		<description>
+    	Configuration Spring : indiquer l'emplacement du fichier de configuration spring-beans 
+    	</description>
+		<param-name>contextConfigLocation</param-name>
+		<param-value>classpath:///spring-dispatcher-servlet.xml</param-value>
+		
+	</context-param>
+	<!-- Bootstrap the root application context as usual using ContextLoaderListener 
+	Nécessite de mettre la dépendances à Spring web car le listener écoute le lancement
+	du server web de tomcat-->
+	<listener>
+		<listener-class>org.springframework.web.context.ContextLoaderListener</listener-class>
+	</listener>
+```
 
 
 # RESSOURCES
