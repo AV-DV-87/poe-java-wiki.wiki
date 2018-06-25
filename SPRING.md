@@ -14,7 +14,7 @@ Application context = container beans de Spring
 * récupération des dépendances sur mvn repository.
 * configuration d'une Servlet dans java/resources/spring-dispatcher-servlet.xml [metadata config](https://docs.spring.io/spring/docs/5.0.7.RELEASE/spring-framework-reference/core.html#beans-factory-metadata)
 
-```Exemple
+```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- déclaration d'un container de beans léger -->
 <beans xmlns="http://www.springframework.org/schema/beans"
