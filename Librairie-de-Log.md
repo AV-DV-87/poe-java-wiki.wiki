@@ -1,4 +1,4 @@
-## Différentes livrairies de log : 
+## Différentes librairies de log : 
 * LogBack
 * 
 
