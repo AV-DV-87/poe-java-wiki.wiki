@@ -5,7 +5,7 @@ https://help.github.com/articles/syncing-a-fork/
 * `git add .`
 * `git commit`
 * `git fetch upstream`
-* `ggit merge upstream/master`
+* `git merge upstream/master`
 
 # Se connecter à GIT 
 * `git remote add origin https//github.com/USER/xxxx.git`
