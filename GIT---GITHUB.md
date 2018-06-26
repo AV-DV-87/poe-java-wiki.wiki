@@ -23,7 +23,7 @@ https://help.github.com/articles/syncing-a-fork/
 `git push origin master`
 
 # Si conflit, une solution : 
-* `git stach (mise de coté de vos modifs)`
+* `git stash (mise de coté de vos modifs)`
 * `git pull (rapatriement des modification du server)`
-* `git stach pop ( fusion de la version pullé et de la votre)`
+* `git stash pop ( fusion de la version pullé et de la votre)`
 * `Ensuite sur Eclipse, il reste plus qu'à faire le tri/supprimer les doublons éventuels.`
