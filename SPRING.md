@@ -10,13 +10,13 @@ Il comprend tous les autres :
 # Vocabulaire
 Application context = container beans de Spring
 
-# Installation : 
+# Configuration : 
 * **Ajout des dépendances** sur mvn repository.
     * Spring context (beans, aop, core, expression)
     * Spring Web
 * Creer un fichier XML de **context Spring** : 
 
-configuration d'une Servlet dans java/resources/spring-dispatcher-servlet.xml [metadata config](https://docs.spring.io/spring/docs/5.0.7.RELEASE/spring-framework-reference/core.html#beans-factory-metadata)
+configuration d'une Servlet dans java/resources/spring-dispatcher-servlet.xml ou applicationContext.xml [metadata config](https://docs.spring.io/spring/docs/5.0.7.RELEASE/spring-framework-reference/core.html#beans-factory-metadata)
 
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
@@ -46,7 +46,7 @@ configuration d'une Servlet dans java/resources/spring-dispatcher-servlet.xml [m
 ```
 * Modification du démarrage de l'application web : 
 
-Ajout d'un listener et des paramètres de context dans web.xml : 
+Ajout d'un listener et des paramètres de context dans **web.xml** : 
 ```XML
 <context-param>
 		<description>
@@ -62,15 +62,29 @@ Ajout d'un listener et des paramètres de context dans web.xml :
 	<listener>
 		<listener-class>org.springframework.web.context.ContextLoaderListener</listener-class>
 	</listener>
+</context-param>
 ```
 
 # INJECTION
 
-* Exemple d'injection direct du beans : 
+* Exemple d'injection direct du beans :
+ 
 ```JAVA
         @Autowired
 	private ArticleService service;
 ```
+
+# CAS PARTICULIER DE LA SERVLET
+Récupération du contexte des beans Spring (root)
+
+```JAVA
+	public void init() throws ServletException {
+		WebApplicationContext context = WebApplicationContextUtils.getWebApplicationContext(getServletContext());
+		ctx = context.getAutowireCapableBeanFactory();
+		ctx.autowireBean(this);
+	}
+```
+
 
 
 # RESSOURCES
