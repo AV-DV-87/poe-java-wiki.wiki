@@ -27,3 +27,6 @@ https://help.github.com/articles/syncing-a-fork/
 * `git pull (rapatriement des modification du server)`
 * `git stash pop ( fusion de la version pullé et de la votre)`
 * `Ensuite sur Eclipse, il reste plus qu'à faire le tri/supprimer les doublons éventuels.`
+
+# DOCUMENTATION OFFICIELLE
+[GIT-DOC](https://git-scm.com/book/fr/v2)
