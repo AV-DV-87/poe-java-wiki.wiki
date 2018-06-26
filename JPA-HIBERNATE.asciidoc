@@ -1,0 +1,23 @@
+# INTÉRÊT 
+* Gestion des pool de connections
+* Utilisation de JAVA seulement pour effectuer des requêtes SQL
+* Gestion des transactions (en opposition à une transaction = un commit)
+    * intégrité des données = transaction (complète) sinon rollback
+
+# JTA (JAVA TRANSACTION API)
+La solution standard de gestion des transactions = **Obligatoire**
+    * attention différentes solutions avec des dimensionnement différents
+
+# REPOSITORY
+Classe de DAO amélioré qui utilise le Bean EntityManager
+
+# Entitty Manager de Srping :
+    * EntityManagerFactory
+        * "Name"
+            * Persistence Unit (autre context avec tous ce qui a été persisté)
+
+EntityManager manipule seulement les entités présentes dans la persistence context = notion de mise en cache pour améliorer les performances. Il n'y a pas d'opérations directes sur a BDD.
+
+# Autres alternatives à Hibernate
+* EclipseLink
+* OpenJPA (OpenSource)
