@@ -1,5 +1,8 @@
 # Synchroniser un fork : 
 https://help.github.com/articles/syncing-a-fork/
+* `git add .`
+* `git commit`
+* `git push`
 * `git remote add upstream https://github.com/AV-DV-87/modele-en-couche-v2`
 * `git fetch upstream`
 * `git add .`
