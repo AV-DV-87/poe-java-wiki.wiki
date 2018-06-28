@@ -10,6 +10,9 @@
     * [MAVEN](https://github.com/AV-DV-87/poe-java-wiki/wiki/Maven)
     * [LIB LOGS](https://github.com/AV-DV-87/poe-java-wiki/wiki/Librairie-de-Log)
     * [CONFIG MySQL](https://github.com/AV-DV-87/poe-java-wiki/wiki/Config-MySQL)
+
+* [ASTUCES ET DEBUG](https://github.com/AV-DV-87/poe-java-wiki/wiki/!!-DEBUG-!!---!!-ASTUCES-!!)
+
 * [A Faire]
     - [ ] Java Bases
     - [ ] Java Avancé
