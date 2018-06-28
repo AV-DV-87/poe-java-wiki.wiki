@@ -1,17 +1,19 @@
-1 [COURS](#)
+1. [COURS](#)
+
     * [JAVASCRIPT](https://github.com/AV-DV-87/poe-java-wiki/wiki/JAVASCRIPT)
     * [FRAMEWORK](https://github.com/AV-DV-87/poe-java-wiki/wiki/FRAMEWORK)
     * [SPRING](https://github.com/AV-DV-87/poe-java-wiki/wiki/SPRING)
     * [JPA/HIBERNATE](https://github.com/AV-DV-87/poe-java-wiki/wiki/JPA-HIBERNATE)
     * [ANGULAR](https://github.com/AV-DV-87/poe-java-wiki/wiki/ANGULAR)
-2 [Outils](https://github.com/AV-DV-87/poe-java-wiki/wiki/Maven)
+
+2. [Outils](https://github.com/AV-DV-87/poe-java-wiki/wiki/Maven)
     * [UML](https://github.com/AV-DV-87/poe-java-wiki/wiki/UML)
     * [GIT / GITHUB](https://github.com/AV-DV-87/poe-java-wiki/wiki/GIT---GITHUB)
     * [MAVEN](https://github.com/AV-DV-87/poe-java-wiki/wiki/Maven)
     * [LIB LOGS](https://github.com/AV-DV-87/poe-java-wiki/wiki/Librairie-de-Log)
     * [CONFIG MySQL](https://github.com/AV-DV-87/poe-java-wiki/wiki/Config-MySQL)
 
-3 [ASTUCES ET DEBUG](https://github.com/AV-DV-87/poe-java-wiki/wiki/!!-DEBUG-!!---!!-ASTUCES-!!)
+3. [ASTUCES ET DEBUG](https://github.com/AV-DV-87/poe-java-wiki/wiki/!!-DEBUG-!!---!!-ASTUCES-!!)
 
 * [A Faire]
     - [ ] Java Bases
