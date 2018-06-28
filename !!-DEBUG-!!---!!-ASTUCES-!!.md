@@ -32,3 +32,12 @@ JSP->article.jsp->form HTML-> **FILRE HTTP** ->Servlet->doPost->Service->Repo->B
 		<url-pattern>/*</url-pattern>
 	</filter-mapping>
 ```
+
+## Serializable :
+Les objets pouvant être transformé en flux = optimise les échanges d'informations sur le réseau.
+
++ avantage quand passage en context persistence
+
++ avantage quand les couches sont pas sur le même server
+
+
