@@ -11,6 +11,9 @@ La solution standard de gestion des transactions = **Obligatoire**
 
 ## REPOSITORY
 Classe de DAO amélioré qui utilise le Bean EntityManager
+Possibilité de faire des requêtes personnalisés directement en codant un méthode :
+
+[SPRING - correspondance méthode - SQL](https://docs.spring.io/spring-data/jpa/docs/current/reference/html/#jpa.query-methods.query-creation)
 
 ## Entitty Manager de Srping :
     * EntityManagerFactory
