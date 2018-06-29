@@ -28,3 +28,9 @@ Configuration du header du dispatcher :
         http://www.springframework.org/schema/mvc
         http://www.springframework.org/schema/mvc/spring-mvc.xsd">
 ```
+
+```MVC
+<!-- gestion auto bean -->
+<mvc:annotation-driven />
+```
+
