@@ -85,6 +85,8 @@ Récupération du contexte des beans Spring (root)
 	}
 ```
 
+# RESUME
+![](https://github.com/AV-DV-87/poe-java-wiki/blob/master/Spring-framework.jpg)
 
 
 # RESSOURCES
