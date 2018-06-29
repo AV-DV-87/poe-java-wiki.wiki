@@ -1,4 +1,4 @@
-## Installation
+## Installation :
 
 Dépendances MAVEN :
 ```XML
@@ -11,6 +11,7 @@ Dépendances MAVEN :
 ```
 
 Configuration du header du dispatcher :
+
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Déclaration du conteneur de beans léger : ApplicationContext de Spring -->
@@ -33,4 +34,29 @@ Configuration du header du dispatcher :
 <!-- gestion auto bean -->
 <mvc:annotation-driven />
 ```
+
+Web.xml et servlet spring-dispatcher :
+```MVC
+        <servlet>
+	<!-- evite le init param -->
+		<servlet-name>spring-dispatcher</servlet-name>
+		<servlet-class>org.springframework.web.servlet.DispatcherServlet</servlet-class>
+	</servlet>
+	
+
+	<!--  -->
+	<servlet-mapping>
+		<servlet-name>spring-dispatcher</servlet-name>
+		<url-pattern>/</url-pattern>
+	</servlet-mapping>
+```
+
+
+## Annotations :
+
+
+## Gestion des URLS
+
+
+
 
