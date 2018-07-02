@@ -6,6 +6,7 @@
     * [JPA/HIBERNATE](https://github.com/AV-DV-87/poe-java-wiki/wiki/JPA-HIBERNATE)
          * [Relation entité](#)
          * [MVC](https://github.com/AV-DV-87/poe-java-wiki/wiki/Spring-MVC)
+    * [WEBSERVICES](https://github.com/AV-DV-87/poe-java-wiki/wiki/WEBSERVICES)
     * [ANGULAR](https://github.com/AV-DV-87/poe-java-wiki/wiki/ANGULAR)
 
 2. [Outils](https://github.com/AV-DV-87/poe-java-wiki/wiki/Maven)
