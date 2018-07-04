@@ -17,6 +17,8 @@
     * [MAVEN](https://github.com/AV-DV-87/poe-java-wiki/wiki/Maven)
     * [LIB LOGS](https://github.com/AV-DV-87/poe-java-wiki/wiki/Librairie-de-Log)
     * [CONFIG MySQL](https://github.com/AV-DV-87/poe-java-wiki/wiki/Config-MySQL)
+    * [SONARQUBE](https://github.com/AV-DV-87/poe-java-wiki/wiki/SONARQUBE-(qualit%C3%A9-du-code))
+
 
 3. [ASTUCES ET DEBUG](https://github.com/AV-DV-87/poe-java-wiki/wiki/!!-DEBUG-!!---!!-ASTUCES-!!)
 
