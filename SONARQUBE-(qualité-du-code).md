@@ -12,3 +12,7 @@ Permet d'analyser la qualité du code.
 * Quality profil -> restore -> fichier XML
 * Mettre le profil par défaut
 * CMD positionné dans le dossier du projet commande sonar:sonar
+
+# Réglages exclusions des JS et autres ressources :
+
+* Analysis scope -> files -> global source file exclusion -> src/main/js
