@@ -1,0 +1,3 @@
+# SCHEMA BEANS SCOPE
+
+# 
