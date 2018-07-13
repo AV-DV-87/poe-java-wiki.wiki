@@ -4,6 +4,7 @@
     * [JAVASCRIPT](https://github.com/AV-DV-87/poe-java-wiki/wiki/JAVASCRIPT)
     * [FRAMEWORK](https://github.com/AV-DV-87/poe-java-wiki/wiki/FRAMEWORK)
     * [SPRING](https://github.com/AV-DV-87/poe-java-wiki/wiki/SPRING)
+        * [Annotations](https://github.com/AV-DV-87/poe-java-wiki/wiki/Spring-Config-Annotations)
     * [JPA/HIBERNATE](https://github.com/AV-DV-87/poe-java-wiki/wiki/JPA-HIBERNATE)
          * [Relation entité](#)
          * [MVC](https://github.com/AV-DV-87/poe-java-wiki/wiki/Spring-MVC)
