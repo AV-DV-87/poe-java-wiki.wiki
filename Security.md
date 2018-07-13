@@ -19,6 +19,7 @@ pom.xml
 
 2. **Création d'une classe de configuration**
 SecurityConfig.java
+Ne pas oublier d'importer cette config dans la classe de configuration générale de Spring : @Import({ SecurityConfig.class })
 ```JAVA
 package fr.gtm.project.proxibanque.config;
 
