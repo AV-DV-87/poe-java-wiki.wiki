@@ -73,14 +73,6 @@ public class MvcConfig {
 }
 ```
 
-Annotations obligatoires de class
-
-InternalViewResolver
-
-LocalContainerEntityManagerFactoryBean : factory de factory de beans
-
-PlatformTransactionManager 
-
 ## Annotations des Services et Component + SCOPES
 
 @service--->Singleton par défaut
