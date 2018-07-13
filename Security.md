@@ -68,4 +68,72 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
 }
 ```
 
-3. 
+3. **Création d'un service d'authentification** 
+
+```JAVA
+package fr.gtm.project.proxibanque.business;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.security.core.userdetails.UserDetails;
+import org.springframework.security.core.userdetails.UserDetailsService;
+import org.springframework.security.core.userdetails.UsernameNotFoundException;
+import org.springframework.stereotype.Service;
+
+import fr.gtm.project.proxibanque.dao.AdvisorDao;
+
+@Service
+public class AuthService implements UserDetailsService {
+
+	@Autowired
+	private AdvisorDao repo;
+        //Methode permettant l'appel à la DAO pour verification du username ou du champs voulu
+	@Override
+	public UserDetails loadUserByUsername(String username)
+			throws UsernameNotFoundException {
+		return this.repo.findOneByLogin(username);
+	}
+
+}
+```
+
+
+4. **Lien avec l'entité : implémentation de UserDetails de SecurityCore**
+
+Implementation de UserDetails dans la classe entité concerné :
+```JAVA
+        @Override
+	@Transient
+	public Collection<GrantedAuthority> getAuthorities() {
+		return new ArrayList<GrantedAuthority>();
+	}
+
+	@Transient
+	@Override
+	public String getUsername() {
+		return this.login;
+	}
+
+	@Transient
+	@Override
+	public boolean isAccountNonExpired() {
+		return true;
+	}
+
+	@Transient
+	@Override
+	public boolean isAccountNonLocked() {
+		return true;
+	}
+
+	@Transient
+	@Override
+	public boolean isCredentialsNonExpired() {
+		return true;
+	}
+
+	@Transient
+	@Override
+	public boolean isEnabled() {
+		return true;
+	}
+```
