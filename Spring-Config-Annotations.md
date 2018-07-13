@@ -1,6 +1,6 @@
 # Resources
 * [Formation Proxibanque -> security branch](https://github.com/Elvynia/formation-proxibanque)
-* [Spring Documentation](https://docs.spring.io/spring/docs/4.3.12.RELEASE/spring-framework-reference/htmlsingle/)
+* [Spring Documentation](https://docs.spring.io/spring/docs/5.0.7.RELEASE/spring-framework-reference/)
 
 # Configuration
 
