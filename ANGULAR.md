@@ -14,6 +14,10 @@ Langage open-source développé par Microsoft en vue de sécurisé et d'amélior
 
 Ce langage est ensuite transcompilé en Javascript ce qui lui permet d'être interprété par le navigateur.
 
+**GESTIONNAIRE DE PACKAGE NPM**
+
+[NPM Officiel](https://www.npmjs.com/)
+
 # RESSOURCES
 [Documentation Angular](https://angular.io/docs)
 
