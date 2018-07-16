@@ -30,6 +30,14 @@ Plateforme "événementiel" et pensé pour le réseau (montée en charge OK OK)
 
 [NPM Officiel](https://www.npmjs.com/)
 
+Commandes vitales :
+
+* init : projet NPM sans Angular
+* install / uninstall : gestion des dépendances avec le nom du package et éventuellement tag de version @tagVersion. Les dépendances transitives sont gérées intelligemment. Différents type de dépendances : Normale(exec et dev), Dev, Peer (transitive/reutilisation de projet à projet). GLOBAL ou -g sur tout l'OS (dossier User).
+* run -> les scripts du package.json avec un racourci npm start
+* view = structure du projet ou + [nom du package] pour voir les versions...
+* version et publish
+
 # RESSOURCES
 [Documentation Angular](https://angular.io/docs)
 
