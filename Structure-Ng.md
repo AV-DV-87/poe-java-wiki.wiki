@@ -11,6 +11,8 @@ Le component prend des inputs pour rendre une vue. L'input peut être directemen
 Syntaxe HTML spécifique dans les component = [Input] et (Output) et double binding [()].
 
 ## Index.html et app.component
+CHARGEMENT = **main.ts** avec le bootstrapModule => propriété bootstrap (amorçage de l'appli par AppComponent)
+
 Le component root est le point d'entrée et est le seul et unique lien avec index.html.
 Ces deux fichiers sont les deux points d'entrée de l'application.
 L'ensemble des scripts javascripts sont appelés en parallèle du chargement de la page (chargement application) et optimisé (minifié ect...).
