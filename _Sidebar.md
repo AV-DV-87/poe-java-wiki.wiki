@@ -12,6 +12,8 @@
     * [WEBSERVICES](https://github.com/AV-DV-87/poe-java-wiki/wiki/WEBSERVICES)
     * [TEST](https://github.com/AV-DV-87/poe-java-wiki/wiki/TEST-avec-JUNIT)
     * [ANGULAR](https://github.com/AV-DV-87/poe-java-wiki/wiki/ANGULAR)
+        * [Structure Projet](https://github.com/AV-DV-87/poe-java-wiki/wiki/Structure-Ng)
+        * 
 
 2. [Outils](https://github.com/AV-DV-87/poe-java-wiki/wiki/Maven)
     * [UML](https://github.com/AV-DV-87/poe-java-wiki/wiki/UML)
