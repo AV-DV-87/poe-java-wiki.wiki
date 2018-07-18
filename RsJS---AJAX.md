@@ -13,4 +13,8 @@ Gestion d'un flux de données
 
 ++promesse de flux de données (pas une seule réponses)
 
+* Observable : données récupérée du flux
+* Subscribe : subrscription à un observable
+* Observer<T> : possibilité d'ajout de l'accusé de reception ou d'un event
+
 
