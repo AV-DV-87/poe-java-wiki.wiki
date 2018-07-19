@@ -17,4 +17,9 @@ Gestion d'un flux de données
 * Subscribe : subrscription à un observable
 * Observer<T> : possibilité d'ajout de l'accusé de reception ou d'un event
 
+## Ressources :
+[Site officiel](http://reactivex.io/)
+
+[Documentation offcielle](https://github.com/Reactive-Extensions/RxJS/tree/master/doc#getting-started-with-rxjs)
+
 
