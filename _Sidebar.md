@@ -16,6 +16,7 @@
         * [Injection dépendances](https://github.com/AV-DV-87/poe-java-wiki/wiki/Dependency-Injection)
         * [Router](https://github.com/AV-DV-87/poe-java-wiki/wiki/Router-NG)
         * [RxJS](https://github.com/AV-DV-87/poe-java-wiki/wiki/RxJS---AJAX)
+        * [Outils]
 
 2. [Outils](https://github.com/AV-DV-87/poe-java-wiki/wiki/Maven)
     * [UML](https://github.com/AV-DV-87/poe-java-wiki/wiki/UML)
