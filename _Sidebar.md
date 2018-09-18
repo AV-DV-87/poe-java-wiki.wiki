@@ -37,3 +37,5 @@
     - [ ] MySQL et JDBC
     - [ ] HTML - CSS - BOOTSTRAP
     - [ ] SERVLET et JSP
+
+4. [ENTRAINEMENT](https://github.com/AV-DV-87/poe-java-wiki/wiki/ENTRAINEMENT)
